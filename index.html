@@ -1,0 +1,77 @@
+<html>
+    <head>
+        <style>
+            body{
+                font-family: sans-serif;
+                padding: 20px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+
+            .main-container{
+                border: 1px solid #ccc;
+                padding: 20px;
+                width: 300px;
+                height: 200px;
+            }
+        
+            .title{
+                font-size: 24px;
+                font-weight: bold;
+                margin-bottom: 15px;
+                color: #333;
+            }
+        
+            .text{
+                font-size: 16px;
+                margin-bottom: 10px;
+            }
+
+            input{
+                padding: 8px;
+                width: 100%;
+                box-sizing: border-box;
+                margin-bottom: 10px;
+            }
+
+            button{
+                padding: 10px;
+                width: 100%;
+                background-color: #28a745;
+                color: white;
+                border: none;
+                cursor: pointer;
+                font-size: 16px;
+            }
+
+            button:hover{
+                background-color: #218838;
+            }
+
+            .result-box{
+                margin-top: 15px;
+                font-size: 20px;
+                font-weight: bold;
+                text-align: center;
+                color: #28a745;
+            }
+        </style>
+    </head>
+    <body>
+
+        <div class="main-container">
+            <div class="title">Римський конвертер</div>
+            
+            <div class="text">Введіть звичайне число:</div>
+            <input type="number" id="myInput" placeholder="Наприклад: 1994">
+            
+            <button onclick="showRomanNumber()">Конвертувати</button>
+            
+            <div id="result" class="result-box"></div>
+        </div>
+
+        <script src="scrypt.js"></script>
+
+    </body>
+</html>
